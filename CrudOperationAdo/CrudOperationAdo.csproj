@@ -11,4 +11,13 @@
     <PackageReference Include="System.Data.SqlClient" Version="4.8.3" />
   </ItemGroup>
 
+  <!--
+    Models/EmployeeCon.cs is unfinished, non-compiling scaffolding (multiple syntax
+    errors) and is not referenced anywhere in the running application. It is excluded
+    from compilation so the project can build and run during development.
+  -->
+  <ItemGroup>
+    <Compile Remove="Models/EmployeeCon.cs" />
+  </ItemGroup>
+
 </Project>
